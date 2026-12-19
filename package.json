@@ -1,11 +1,12 @@
 {
   "name": "json-file-operations-update",
-  "version": "1.0.0",
+  "version": "3.0.0",
   "description": "Versioned JSON file update actions for Node.js.",
   "type": "module",
   "main": "./src/index.js",
   "exports": {
-    ".": "./src/index.js"
+    ".": "./src/index.js",
+    "./v3": "./src/v3/index.js"
   },
   "files": [
     "src",
@@ -13,11 +14,28 @@
     "LICENSE"
   ],
   "scripts": {
-    "test": "node --test \"test/**/*.test.js\""
+    "test": "node test/v3/run.js",
+    "test:v3": "node test/v3/run.js"
   },
   "engines": {
     "node": ">=20"
   },
   "license": "MIT",
-  "author": "KeshavSoft"
+  "author": "KeshavSoft",
+  "homepage": "https://keshavsoft.github.io/json-file-operations-docs/update.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/keshavsoft/json-file-operations-update.git"
+  },
+  "bugs": {
+    "url": "https://github.com/keshavsoft/json-file-operations-update/issues"
+  },
+  "keywords": [
+    "json",
+    "file",
+    "crud",
+    "nodejs",
+    "keshavsoft",
+    "v3"
+  ]
 }
